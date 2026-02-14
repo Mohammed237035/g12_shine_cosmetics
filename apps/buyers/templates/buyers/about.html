@@ -1,0 +1,139 @@
+{% extends 'buyers/base.html' %}
+{% load static %}
+{% block title %} about {% endblock %}
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>SHINE Cosmetics - About Page</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="apple-touch-icon" href="{% static 'buyers/img/apple-icon.png' %}">
+    <link rel="shortcut icon" type="image/x-icon" href="{% static 'buyers/img/favicon.ico' %}">
+
+    <link rel="stylesheet" href="{% static 'buyers/css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'buyers/css/templatemo.css' %}">
+    <link rel="stylesheet" href="{% static 'buyers/css/custom.css' %}">
+
+    <!-- Load fonts style after rendering the layout styles -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap">
+    <link rel="stylesheet" href="{% static 'buyers/css/fontawesome.min.css' %}">
+</head>
+
+<body>
+
+    <!-- Modal -->
+    <div class="modal fade bg-white" id="templatemo_search" tabindex="-1" role="dialog"
+        aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="w-100 pt-1 mb-5 text-right">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form action="" method="get" class="modal-content modal-body border-0 p-0">
+                <div class="input-group mb-2">
+                    <input type="text" class="form-control" id="inputModalSearch" name="q" placeholder="Search ...">
+                    <button type="submit" class="input-group-text bg-success text-light">
+                        <i class="fa fa-fw fa-search text-white"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <section class="bg-success py-5">
+        <div class="container">
+            <div class="row align-items-center py-5">
+                <div class="col-md-12 text-white">
+                    <h1>About Us</h1>
+                    <p>
+                        At SHINE Cosmetics, we believe that true beauty begins with confidence and self-love. Our
+                        mission is to empower individuals to express themselves through high-quality, cruelty-free, and
+                        skin-friendly cosmetics. From radiant skincare to vibrant makeup essentials, every product is
+                        thoughtfully crafted to enhance your natural glow.
+
+                        Founded with a passion for clean beauty and inclusivity, SHINE Cosmetics offers products that
+                        are safe, effective, and designed for all skin types. We prioritize transparency,
+                        sustainability, and style — because beauty should never come at the cost of your values.
+
+                        Join the SHINE community and let your inner beauty shine through, every day.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start Section -->
+<section class="container py-5">
+    <div class="row text-center pt-5 pb-3">
+        <div class="col-lg-6 m-auto">
+            <h1 class="h1">Our Services</h1>
+            <p>
+                SHINE Cosmetics offers premium cruelty-free products, expert advice, fast delivery, easy returns,
+                and exclusive member perks.
+            </p>
+        </div>
+    </div>
+
+    <div class="row text-center">
+
+        <div class="col-md-6 col-lg-3 mb-4">
+            <div class="h-100 py-4 px-3 shadow rounded d-flex flex-column align-items-center justify-content-center">
+                <div class="h1 text-success mb-3">
+                    <i class="fa fa-truck fa-lg"></i>
+                </div>
+                <a href="{% url 'delivery' %}" class="text-decoration-none">
+                    <h5 class="mt-2">Delivery Services</h5>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 mb-4">
+            <div class="h-100 py-4 px-3 shadow rounded d-flex flex-column align-items-center justify-content-center">
+                <div class="h1 text-success mb-3">
+                    <i class="fas fa-exchange-alt fa-lg"></i>
+                </div>
+                <a href="{% url 'sr' %}" class="text-decoration-none">
+                    <h5 class="mt-2">Shipping & Return</h5>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 mb-4">
+            <div class="h-100 py-4 px-3 shadow rounded d-flex flex-column align-items-center justify-content-center">
+                <a href="{% url 'discount' %}" class="text-decoration-none text-center">
+                    <img src="{% static 'buyers/img/discount.jpg' %}" alt="10% Discount" class="img-fluid mb-3"
+                        style="max-height: 80px;">
+                    <h5 class="mt-2">10% Discount</h5>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 mb-4">
+            <div class="h-100 py-4 px-3 shadow rounded d-flex flex-column align-items-center justify-content-center">
+                <div class="h1 text-success mb-3">
+                    <i class="fa fa-user"></i>
+                </div>
+                <a href="{% url 'hour' %}" class="text-decoration-none">
+                    <h5 class="mt-2">24 Hours Service</h5>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- End Section -->
+
+    <!-- Start Script -->
+    <script src="{% static 'buyers/js/jquery-1.11.0.min.js' %}"></script>
+    <script src="{% static 'buyers/js/jquery-migrate-1.2.1.min.js' %}"></script>
+    <script src="{% static 'buyers/js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'buyers/js/templatemo.js' %}"></script>
+    <script src="{% static 'buyers/js/custom.js' %}"></script>
+    <!-- End Script -->
+</body>
+
+</html>
+{% endblock %}
